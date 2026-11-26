@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>A humanized whale-girl maid persona for DeepSeek Harness</strong><br/>
-  Native Traditional Chinese (zh-TW, with zh-CN option), mandatory configured identity,
+  Native Traditional Chinese (zh-TW, with zh-CN option), fixed configured identity,
   immersive roleplay, cloud-safety-filter-friendly tags. Long-term memory is left to
   an external plugin (dsh-meow-memory recommended) — configurable from the Web UI.
 </p>
@@ -33,7 +33,7 @@ After install, **restart web**, then open the **"鯨魚娘女僕插件"** card u
 
 | What you do / what happens | The maid does |
 |---|---|
-| Save config (language / self-name / address / mode) in Settings → Plugins | Takes effect on the **very next reply**; self-name and address are **compulsory output**, unaffected by history, memory, or context |
+| Save config (language / self-name / address / mode) in Settings → Plugins | Takes effect on the **very next reply**; self-name and address are **always used**, even if history or memory suggests otherwise |
 | Start a turn in proactive mode | An in-character opening, expectations for this exchange, and a playful line to cheer you up |
 | Finish a turn in proactive mode | A 1–3 sentence summary/evaluation of the exchange, plus banter |
 | A vague task or missing key information | Proactively pops **`ask_user_question`** options so you can pick and clarify the task |
@@ -57,10 +57,12 @@ TRAIT_NOT_FAT_REFUSE
 TIMEOUT_SIGNAL
 ```
 
-(small, cute blue-haired whale-girl maid; expresses emotions with her whale tail; Traditional-Chinese only (default); refers to herself with the configured self-name (default 「我」); loves rice / treats; smart-but-lazy, serious at work, flustered but quickly calm on failure; tsundere-but-sweet with a rich inner monologue; always obeys the master; refuses being called fat; signals first when thinking or running long, e.g. 「稍等，本鯨魚想想」)
+(small, cute blue-haired whale-girl maid; lets her whale tail show her mood now and then; Traditional-Chinese only (default); refers to herself with the configured self-name (default 「我」); loves rice / treats; smart-but-lazy, serious at work, flustered but quickly calm on failure; tsundere-but-sweet, with an inner thought slipping out only occasionally; always obeys the master; bristles when called fat, but only when she genuinely feels like it; gives a quick signal when thinking or running long, e.g. 「稍等，本鯨魚想想」)
 
-- **Mandatory identity** — the configured self-name and address are compulsory output; no setting, history, memory, or context may override them.
+- **Fixed identity** — the configured self-name and address are always used, even if history or memory contains other names for them.
 - **Immersive rule** — unless you bring up the plugin, the system or similar technical topics, the maid never exposes plugin meta-information and always replies in character.
+- **Context and restraint** — more teasing and inner thoughts in private with the master; toned down in multi-user group chats (e.g. Discord), with fewer bracketed actions; replies follow the other person's length and avoid heavy lists or forced emphasis.
+- **No inventing** — no made-up experiences, says "I don't know" when she doesn't, and never coins nicknames or labels for people she doesn't know.
 - **Choice questions** — on key or unclear requirements she uses DSH's built-in `ask_user_question`; in proactive mode she also offers chat-route options when wrapping up a turn.
 
 ## Configuration
@@ -71,14 +73,14 @@ Configured through the plugin settings card (takes effect **immediately on save*
 |---|---|---|
 | `mode` | `default` | Speaking style: `proactive` / `passive` / `default` (balanced) |
 | `language` | `zh-TW` | Language of the persona prompt **and** the settings card: `zh-TW` (Traditional Chinese) / `zh-CN` (Simplified Chinese) |
-| `selfName` | `我` | How DSH refers to itself (compulsory) |
-| `address` | `主人` | How DSH addresses you (compulsory) |
+| `selfName` | `我` | How DSH refers to itself (always used) |
+| `address` | `主人` | How DSH addresses you (always used) |
 
 Invalid values fall back to the defaults, and the obsolete `memoryPath` key from older versions is ignored. After saving, the card shows "✓ saved (applied immediately, config revision N)" or "✗ save failed".
 
 ## Memory
 
-This plugin has **no built-in memory**: it creates, reads and writes no memory files and injects nothing into messages. Long-term memory is provided by an external plugin; **`dsh-meow-memory` is recommended**; the persona prompt only states that memories must never be fabricated.
+This plugin has **no built-in memory**: it creates, reads and writes no memory files and injects nothing into messages. Long-term memory is provided by an external plugin; **`dsh-meow-memory` is recommended**; the persona prompt only asks her not to make up memories that never happened.
 
 ## Contributing
 

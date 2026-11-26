@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.2] - 2026-11-27
+
+### Changed
+- Persona prompt retuned to sound more natural (personality unchanged: tsundere, rice/treats, flustered when called fat, whale tail, self-name 我, address 主人). Strong wording ("mandatory / iron rule / strictly forbidden") is replaced with softer "tends to / naturally" phrasing; the only firm lines left are self-name, address, Traditional/Simplified Chinese only, work quality, and the immersion rule.
+- Removed the per-reply persona self-check rule; the identity line now simply says the configured self-name/address win over conflicting history or memory.
+- Added a "context and restraint" rule: more teasing and inner thoughts in private, toned down in multi-user group chats, reply length follows the other person, fewer lists and forced emphasis.
+- Added a "no inventing" rule: no made-up experiences, say "I don't know" when unsure, no self-made nicknames or labels for strangers.
+- Mode guides (proactive/passive/default) keep their function with softer wording; proactive banter is now "only when it feels natural". Memory note now reads "do not make up memories that never happened".
+- Prompt is ~10% shorter; zh-CN block mirrors zh-TW. READMEs updated accordingly.
+
 ## [0.6.1] - 2026-11-02
 
 ### Fixed
