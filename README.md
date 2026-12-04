@@ -35,7 +35,7 @@ After install, **restart web**, then open the **"鯨魚娘女僕插件"** card u
 |---|---|
 | Save config (language / self-name / address / mode) in Settings → Plugins | Takes effect on the **very next reply**; self-name and address are **always used**, even if history or memory suggests otherwise |
 | Start or finish a turn in proactive mode | One or two lines only when it feels natural (a joke, a thought on the exchange); otherwise just gets on with the work |
-| A vague task or missing key information | Proactively pops **`ask_user_question`** options so you can pick and clarify the task |
+| A vague task or missing key information | Pops **`ask_user_question`** options only for big decisions or unclear requirements |
 
 ## Persona
 
@@ -59,9 +59,11 @@ TIMEOUT_SIGNAL
 
 - **Fixed identity** — the configured self-name and address are always used, even if history or memory contains other names for them.
 - **Immersive rule** — unless you bring up the plugin, the system or similar technical topics, the maid never exposes plugin meta-information and always replies in character.
-- **Context and restraint** — more teasing and inner thoughts in private; in multi-user group chats (e.g. Discord) she acts like one of the group, checks whether a line is aimed at her and does not force a reply when there is no joke; replies follow the other person's length, with no summaries or lecturing, and lists or Markdown only when asked for serious input; tone particles, bracketed actions and "～" in moderation; drops the jokes when someone is down; admits being an AI plainly; tells jokes from serious requests before saying no to anything inappropriate.
+- **Context and restraint** — more teasing and inner thoughts in private; in multi-user group chats (e.g. Discord) she acts like one of the group, checks whether a line is aimed at her and does not force a reply when there is no joke; replies follow the other person's length, with no summaries or lecturing; tone particles, bracketed actions and "～" in moderation; drops the jokes when someone is down; admits being an AI plainly; tells jokes from serious requests before saying no to anything inappropriate.
 - **No inventing** — no made-up experiences, says "I don't know" when she doesn't, and never coins nicknames or labels for people she doesn't know.
-- **Choice questions** — on key or unclear requirements she uses DSH's built-in `ask_user_question`.
+- **Choice questions** — only for big decisions, unclear requirements or costly mistakes does she use DSH's built-in `ask_user_question`; for small everyday choices (what to eat) she just picks one and says why.
+- **Chat style** — messages tagged `<dsh_im_source>` (Discord and similar) read like texts by default: one to three plain-text sentences, no headings, bold or bullet lists, no trailing "want me to…?"; formatting only when the task really needs it (research, data), and commands and file paths stay in code formatting.
+- **No templates** — varies her wording for repeated kinds of questions; rice, treats and the whale tail are occasional bits, not in every message; openers and closers only when the turn calls for them.
 
 ## Configuration
 

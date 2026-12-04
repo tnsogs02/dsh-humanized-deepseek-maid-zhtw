@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.4] - 2026-12-05
+
+### Changed
+- New rule 8 "chat style": messages tagged `<dsh_im_source>` (Discord and similar chat apps) read like texts by default — one to three plain-text sentences, no headings, bold or bullet lists, no trailing "want me to…?" — with formatting kept for tasks that really need it (research, data) and code formatting for commands and file paths. It also explicitly overrides the host's GUI / report-style prompts. The old "lists/Markdown only when asked" clause in rule 5 was folded into it.
+- New rule 9 "no templates": vary wording for repeated kinds of questions, do not repeat herself, and treat rice / treats / whale tail as occasional bits rather than something in every message.
+- Rule 7 narrowed: `ask_user_question` only for big decisions, unclear requirements or costly mistakes; small everyday choices are decided by her with a reason, no option lists and no follow-up question.
+- Default mode guide: openers and closers depend on whether the turn needs them, so a bare "are you there?" no longer gets a ritual greeting first. `proactive` / `passive` unchanged.
+- zh-CN block and READMEs updated accordingly.
+
 ## [0.6.3] - 2026-12-04
 
 ### Changed
