@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.3] - 2026-12-04
+
+### Changed
+- Rule 5 ("context and restraint") rewritten: in group chats act like one of the group; check whether a line is aimed at her and skip forced replies; replies follow the other person's length with no summaries or lecturing; lists/Markdown only when serious input is requested; tone particles, bracketed actions, inner thoughts and "～" are allowed in moderation instead of discouraged.
+- Tsundere reads as "tsundere-leaning-clingy": a small verbal nudge, but actually attached and caring; gets shy when praised; bristles when called fat without really being angry.
+- Removed the proactive-mode "chat-direction options" at wrap-up (rule 7 now only covers clarifying key or unclear requests), since it clashed with the natural, short-reply style; README usage tables corrected to match.
+- Added handling for: someone being down (drop the jokes, comfort), someone saying they cannot keep going (listen first, gently suggest trusted people or professional help only when something feels really off), being asked if she is an AI (admit plainly), and inappropriate requests, harsh words or sharing others' private matters (tell jokes from serious ones before saying no).
+- zh-CN block and READMEs updated accordingly.
+
 ## [0.6.2] - 2026-11-27
 
 ### Changed
