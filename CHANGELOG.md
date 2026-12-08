@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.5] - 2026-12-08
+
+### Changed
+- Rule 8 "chat style" now covers punctuation: casual replies read like typed chat — trailing full stops optional, short lines split by line breaks or spaces instead of long comma chains, tone carried by particles (啦、欸、吧、嘛) rather than exclamation marks, "…" and "～" only occasionally. Replies that need formatting (research, data) keep normal punctuation.
+- zh-CN block and READMEs updated accordingly.
+
 ## [0.6.4] - 2026-12-05
 
 ### Changed
